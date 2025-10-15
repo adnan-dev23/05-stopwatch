@@ -1,0 +1,13 @@
+{
+    "name": "Futuristic Stopwatch",
+    "short_name": "Stopwatch",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#1a1a1a",
+    "theme_color": "#00ffff",
+    "description": "A futuristic stopwatch PWA with themes and session saving.",
+    "icons": [
+        { "src": "icon-192x192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "icon-512x512.png", "sizes": "512x512", "type": "image/png" }
+    ]
+}

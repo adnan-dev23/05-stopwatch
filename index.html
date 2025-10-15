@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="stopwatch-container">
+        <div class="theme-switcher">
+            <button id="cyberpunkBtn" class="theme-btn active">Cyberpunk</button>
+            <button id="matrixBtn" class="theme-btn">Matrix</button>
+        </div>
+        <div id="display" class="time-display">00:00:00.00</div>
+        <div class="controls">
+            <button id="startStopBtn" class="control-btn">Start</button>
+            <button id="lapBtn" class="control-btn">Lap</button>
+            <button id="resetBtn" class="control-btn">Reset</button>
+            <button id="exportBtn" class="control-btn">Export</button>
+        </div>
+        <div class="laps-container">
+            <ul id="laps"></ul>
+        </div>
+    </div>
+    <audio id="clickSound" src="click.mp3" preload="auto"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
